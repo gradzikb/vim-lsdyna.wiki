@@ -32,6 +32,13 @@ Example of use:
 
 ###LsDynaResample
 
+Description: Resample curve with new number of points.
+
+Syntax `:LsDynaScale -p number_of_points`
+Syntax `:LsDynaScale -i increment`
+
+Documentation `:help lsdyna-resample`
+
 ![vimLsDynaResample](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaResample.gif)
 
 ###LsDynaAddPoint
