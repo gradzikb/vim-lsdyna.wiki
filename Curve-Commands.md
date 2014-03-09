@@ -8,15 +8,11 @@ Detail description of each command you can find in plugin documentation: `:help 
 
 ###LsDynaScale
 
-VIM help `:help lsdyna-scale`
-
 Description: Scale x and/or y value on the curve.
 
 Syntax `:LsDynaScale x_sf y_sf`
 
-Arguments:
-x_sf - scaling factor for x data (default value 1.0)
-y_sf - scaling factor for y data (default value 1.0)
+Documentation `:help lsdyna-scale`
 
 Example of use:
 
