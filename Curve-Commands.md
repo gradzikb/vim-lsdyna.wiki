@@ -44,7 +44,7 @@ Documentation `:help lsdyna-resample`
 
 Description: Insert a new point.
 
-Syntax `:LsDynaAddPoint -x`
+Syntax `:LsDynaAddPoint new_x`
 
 Documentation `:help lsdyna-addPoint`
 
