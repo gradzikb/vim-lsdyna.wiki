@@ -19,3 +19,21 @@ Example of use:
 ![vimLsDynaScale](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaScale.gif)
 
 ###LsDynaShift
+
+Description: Shift x and/or y value on the curve.
+
+Syntax `:LsDynaScale x_shift y_shift`
+
+Documentation `:help lsdyna-shift`
+
+Example of use:
+
+![vimLsDynaShift](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaShift.gif)
+
+###LsDynaResample
+
+![vimLsDynaResample](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaResample.gif)
+
+###LsDynaAddPoint
+
+![vimLsDynaAddPoint](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaAddPoint.gif)
