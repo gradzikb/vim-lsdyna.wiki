@@ -5,7 +5,7 @@ The plugin gives you commands to operate *DEFINE_CURVE data lines:
 - LsDynaAddPoint
 
 Detail description of each command you can find in plugin documentation: `:help lsdyna-commands`
-
+***
 ###LsDynaScale
 
 Description: Scale x and/or y value on the curve.
