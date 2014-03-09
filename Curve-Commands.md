@@ -2,12 +2,15 @@ The plugin gives you commands to operate *DEFINE_CURVE data lines:
 
 ###LsDynaScale
 
-VIM help ':help lsdyna-scale'
+VIM help `:help lsdyna-scale`
 
 Description:
+
 Scale x and/or y value on the curve.
+
 Syntax:
-':LsDynaScale x_sf y_sf'
+
+`:LsDynaScale x_sf y_sf`
 
 Arguments:
 x_sf - scaling factor for x data (default value 1.0)
