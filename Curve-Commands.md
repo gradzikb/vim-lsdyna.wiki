@@ -1,8 +1,19 @@
 The plugin gives you commands to operate *DEFINE_CURVE data lines:
 
-LsDynaScale
+###LsDynaScale
 
-You can scale abcissa and/or ordinate values.
+VIM help ':help lsdyna-scale'
+
+Description:
+Scale x and/or y value on the curve.
+Syntax:
 ':LsDynaScale x_sf y_sf'
 
-![vimLsDynaKeyLib](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaKeyLib.gif)
+Arguments:
+x_sf - scaling factor for x data (default value 1.0)
+y_sf - scaling factor for y data (default value 1.0)
+
+Example of use:
+![vimLsDynaScale](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaScale.gif)
+
+###LsDynaShift
