@@ -1,1 +1,6 @@
 Welcome to the vim-lsdyna wiki!
+
+Wiki sections:
+- [Keyword library](https://github.com/gradzikb/vim-lsdyna/wiki/Keyword-Library)
+- [Curve commands](https://github.com/gradzikb/vim-lsdyna/wiki/Curve-Commands)
+- [FAQ](https://github.com/gradzikb/vim-lsdyna/wiki/FAQ)
