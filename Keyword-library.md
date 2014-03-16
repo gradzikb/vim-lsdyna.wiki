@@ -1,5 +1,7 @@
 Keyword library let you in easy way add a new Ls-Dyna keyword into your model.
 
+Documentation: `:help lsdyna-keywordLibrary`
+
 ***
 
 ###Insert a new keyword
@@ -18,8 +20,8 @@ Keyword library is not limited only to one standard keyword.
 
 You can setup a template keyword, it can be:
 - keyword with initial defined parameters
-- the same keyword for different system units (gravity)
 - group of keywords (default master deck with *CONTROL_, *DATABASE_)
+- the same keyword for different system units (gravity)
 - simple material database with frequently used material definitions
 
-
+![vimLsDynaKeyLibTemplate](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaKeyLibTemplate.gif)
