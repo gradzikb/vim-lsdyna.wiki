@@ -1,4 +1,4 @@
-#Control number format for *DEFINE_CURVE data lines
+###Control number format for *DEFINE_CURVE data lines
 
 Number format is controlled by first x value on the curve.
 
