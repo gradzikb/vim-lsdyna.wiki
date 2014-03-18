@@ -20,7 +20,7 @@ Documentation `:help lsdyna-scale`
 
 Description: Shift x and/or y value on the curve.
 
-Syntax `:LsDynaScale x_shift y_shift`
+Syntax `:LsDynaShift x_shift y_shift`
 
 Documentation `:help lsdyna-shift`
 
@@ -30,7 +30,7 @@ Documentation `:help lsdyna-shift`
 
 Description: Resample curve with new number of points.
 
-Syntax `:LsDynaScale -p number_of_points` `:LsDynaScale -i increment`
+Syntax `:LsDynaResample -p number_of_points` `:LsDynaResample -i increment`
 
 Documentation `:help lsdyna-resample`
 
