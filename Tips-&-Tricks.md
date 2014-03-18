@@ -1,12 +1,12 @@
 ***
 
-###How can I control number format in *DEFINE_CURVE keyword?
+###How to control numbers format in *DEFINE_CURVE keyword?
 
 When you are using curve commands number format is controlled by first abcissa value on the curve.
 
-You can use `:LsDynaScale` or `:LsDynaShift` commands with default arguments to change the curve formatting.
+You can use `:LsDynaScale` or `:LsDynaShift` commands with default arguments to change the curve formatting with out change the values.
 
-More details you can find in the documentation `:help lsdyna-numberFormat`
+For more details see documentation `:help lsdyna-numberFormat`
 
 ![vimLsDynaCrvFormat](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaCrvFormat.gif)
 
