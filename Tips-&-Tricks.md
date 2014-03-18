@@ -1,6 +1,6 @@
 ***
 
-###How to control numbers format in *DEFINE_CURVE keyword?
+###Control numbers format in *DEFINE_CURVE keyword?
 
 When you are using curve commands number format is controlled by first abcissa value on the curve.
 
@@ -12,6 +12,6 @@ For more details see documentation `:help lsdyna-numberFormat`
 
 ***
 
-###How can I get a list of all keywords from the library?
+###Get a list of all keywords from the library?
 
 Type asterisk sign (*) in first column of the line and use `Ctrl-Tab`.
