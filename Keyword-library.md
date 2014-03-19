@@ -32,6 +32,6 @@ You can setup a template keyword, it can be:
 
 Keyword library does not have all Ls-Dyna keywords but adding a new keyword is very easy.
 
-The library is just "keywords" folder with all files inside. Each file is a keyword or template. The name of the files are the names you can see in completion list when you use `Ctrl-Tab`.When you want to add a new keyword just create a new file with keyword definition inside and use keyword name as file name. Do not use any extension and use only lowercase letters.
+The library is just "keywords" folder with all files inside. Each file is a keyword or template. The name of the files are the names you can see in completion list when you use `Ctrl-Tab`. When you want to add a new keyword just create a new file with keyword definition inside and use keyword name as file name. Do not use any extension and use only lowercase letters.
 
 ![vimLsDynaKeyLibAdd](https://raw.github.com/wiki/gradzikb/vim-lsdyna/screenshots/vimLsDynaKeyLibAdd.gif)
