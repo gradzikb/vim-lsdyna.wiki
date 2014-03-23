@@ -1,6 +1,6 @@
 ***
 
-###Control numbers format in *DEFINE_CURVE keyword?
+###Control numbers format in *DEFINE_CURVE keyword
 
 When you are using curve commands number format is controlled by first abcissa value on the curve.
 
