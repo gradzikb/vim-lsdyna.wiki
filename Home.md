@@ -2,9 +2,7 @@ Welcome to the vim-lsdyna wiki! Wiki pages are to show and explain main features
 
 You will not find here explanation of ALL features, such place is documentation `:help lsdyna`
 
-***
-
-###Wiki sections:
+##Wiki sections:
 - [Keyword library](https://github.com/gradzikb/vim-lsdyna/wiki/Keyword-Library)
 - [Curve commands](https://github.com/gradzikb/vim-lsdyna/wiki/Curve-Commands)
 - [Tips & Tricks](https://github.com/gradzikb/vim-lsdyna/wiki/Tips-&-Tricks)
