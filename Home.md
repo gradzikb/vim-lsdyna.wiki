@@ -1,4 +1,4 @@
-Welcome to the vim-lsdyna wiki! Wiki pages are to show and explain main features of the plugin you can use.
+Welcome to the vim-lsdyna wiki! Wiki pages are to show and explain main features of the plugin.
 
 You will not find here explanation of ALL features, such place is documentation `:help lsdyna`
 
