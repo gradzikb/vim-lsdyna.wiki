@@ -1,11 +1,24 @@
 ### Movement
 `]]` - jump to next keyword
+
 `[[` - jump to previous keyword
 
-### Commants
+### Comments
 `Alt-c` `Ctrl-c` - comment/uncomment function
-`\c' - put empty comment line below
-`\c' - put empty comment line above
+
+`\c` - put empty comment line below
+
+`\C` - put empty comment line above
 
 ### Separators
-`c` - 
+`\0` - title separator
+
+`\1` - separator line
+`$-------------------------------------------------------------------------------`
+
+`\2` - separator line
+`$-------10--------20--------30--------40--------50--------60--------70--------80`
+
+`\3` - separator line
+`$--------|---------|---------|---------|---------|---------|---------|---------|`
+
