@@ -1,4 +1,5 @@
 # Mappings
+With Ls-Dyna VIM plugin you can use following mappings:
 
 | Mapping    | Command                          |
 |:----------:|:---------------------------------|
@@ -11,13 +12,14 @@
 | `\2`       | insert separator line type 2     |
 | `\3`       | insert separator line type 3     |
 
-
-Most of mappings are two keys and start with `<localleader>` key.
-By default it is `\` key.
-
-You can change `<localleader>` with command: `let maplocalleader = ','`.
-
+## Mappings guide
+Most of mappings are two keys and start with `<localleader>` key (by default `\` key).
+To change `<localleader>` please use command `let maplocalleader = ','` with your vimrc file.
 Now you can use `,c` instead `\c`.
+
+All mappings insert a text below current line. You can insert the same text above with the mapping + `Shift`.
+
+Sometimes mappings of meta keys like `Alt-c` does not work. In this case you can use `Ctrl-c` instead.
 
 ## Separators
 Title separator
