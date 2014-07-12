@@ -1,29 +1,41 @@
-### Movement
-`]]` - jump to next keyword
+# Mappings
 
-`[[` - jump to previous keyword
+| Mapping    | Command                          |
+|:----------:|:---------------------------------|
+| `]]`       | jump to next Ls-Dyna keyword     |
+| `[[`       | jump to previous Ls-Dyna keyword |
+| `ALT-c`    | comment/uncomment current line   |
+| `\c`       | insert empty comment line below  |
+| `\0`       | insert separator with title      |
+| `\1`       | insert separator line type 1     |
+| `\2`       | insert separator line type 2     |
+| `\3`       | insert separator line type 3     |
 
-### Comments
-`Alt-c` `Ctrl-c` - comment/uncomment function
 
-`\c` - put empty comment line below
+Most of mappings are two keys and start with `<localleader>` key.
+By default it is `\` key.
 
-`\C` - put empty comment line above
+You can change `<localleader>` with command: `let maplocalleader = ','`.
 
-### Separators
-`\0` - title separator
+Now you can use `,c` instead `\c`.
+
+## Separators
+Title separator
 ```
 $-------------------------------------------------------------------------------
 $    TITLE
 $-------------------------------------------------------------------------------
 ```
 
-`\1` - separator line
+Separator line type 1
+
 `$-------------------------------------------------------------------------------`
 
-`\2` - separator line
+Separator line type 2
+
 `$-------10--------20--------30--------40--------50--------60--------70--------80`
 
-`\3` - separator line
+Separator line type 3
+
 `$--------|---------|---------|---------|---------|---------|---------|---------|`
 
