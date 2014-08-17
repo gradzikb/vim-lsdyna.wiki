@@ -1,4 +1,4 @@
-###VIM-LsDyna Wiki
+###vim-lsdyna Wiki
 
 Welcome to the vim-lsdyna wiki!
 
