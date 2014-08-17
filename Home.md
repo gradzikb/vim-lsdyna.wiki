@@ -1,8 +1,12 @@
-Welcome to the vim-lsdyna wiki! Wiki pages are to show and explain main features of the plugin.
+### VIM-LsDyna Wiki
 
-You will not find here explanation of ALL features, such place is documentation `:help lsdyna`
+Welcome to the vim-lsdyna wiki!
 
-###Wiki sections:
+Wiki pages is a place where you can find examples of selected plugin features.
+Place where you can find full list of all plugin features and options is documentation `:help lsdyna`.
+It is strongly recommended to read the documentation to know the plugin!
+
+###Wiki pages:
 - [Keyword library](https://github.com/gradzikb/vim-lsdyna/wiki/Keyword-Library)
 - [Curve commands](https://github.com/gradzikb/vim-lsdyna/wiki/Curve-Commands)
 - [Mappings](https://github.com/gradzikb/vim-lsdyna/wiki/Mappings)
